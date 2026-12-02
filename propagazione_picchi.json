@@ -1,0 +1,1539 @@
+{
+  "schema_version": 4,
+  "basin": "Fiume Santerno",
+  "csv_signature": "[[\"santerno_dic_2025.csv\", 99234, 1796130346], [\"santerno_mar_2025.csv\", 67045, 1796130275], [\"santerno_nov_2026.xlsx\", 46152, 1796140338], [\"santerno_set_2024.csv\", 68347, 1796130217]]",
+  "event_files": [
+    "santerno_dic_2025.csv",
+    "santerno_mar_2025.csv",
+    "santerno_nov_2026.xlsx",
+    "santerno_set_2024.csv"
+  ],
+  "event_names": [
+    "Settembre 2024",
+    "Marzo 2025",
+    "Dicembre 2025",
+    "Novembre 2026"
+  ],
+  "n_events": 4,
+  "n_waves_matched": 9,
+  "stations_order": [
+    "Firenzuola Idro",
+    "Borgo Tossignano",
+    "Codrignano",
+    "Imola",
+    "Mordano",
+    "S.Agata",
+    "S.Bernardino"
+  ],
+  "reach_lags_minutes": {
+    "Firenzuola Idro -> Borgo Tossignano": 100,
+    "Borgo Tossignano -> Codrignano": 15,
+    "Codrignano -> Imola": 70,
+    "Imola -> Mordano": 155,
+    "Mordano -> S.Agata": 130,
+    "S.Agata -> S.Bernardino": 125
+  },
+  "waves": [
+    {
+      "evento": "Settembre 2024",
+      "onda": "Settembre 2024",
+      "principale": true,
+      "peaks": {
+        "Firenzuola Idro": {
+          "level_m": 2.12,
+          "time_utc": "2024-09-18 16:45",
+          "truncated": false
+        },
+        "Borgo Tossignano": {
+          "level_m": 2.21,
+          "time_utc": "2024-09-18 18:30",
+          "truncated": false
+        },
+        "Codrignano": {
+          "level_m": 1.36,
+          "time_utc": "2024-09-18 18:15",
+          "truncated": false
+        },
+        "Imola": {
+          "level_m": 3.19,
+          "time_utc": "2024-09-18 20:15",
+          "truncated": false
+        },
+        "Mordano": {
+          "level_m": 11.89,
+          "time_utc": "2024-09-18 23:45",
+          "truncated": false
+        },
+        "S.Agata": {
+          "level_m": 13.51,
+          "time_utc": "2024-09-19 02:00",
+          "truncated": false
+        },
+        "S.Bernardino": {
+          "level_m": 12.6,
+          "time_utc": "2024-09-19 04:00",
+          "truncated": false
+        }
+      }
+    },
+    {
+      "evento": "Marzo 2025",
+      "onda": "Marzo 2025 (Onda 1)",
+      "principale": false,
+      "peaks": {
+        "Firenzuola Idro": {
+          "level_m": 3.99,
+          "time_utc": "2025-03-14 08:30",
+          "truncated": false
+        },
+        "Borgo Tossignano": {
+          "level_m": 2.33,
+          "time_utc": "2025-03-14 10:00",
+          "truncated": false
+        },
+        "Codrignano": {
+          "level_m": 1.43,
+          "time_utc": "2025-03-14 10:45",
+          "truncated": false
+        },
+        "Imola": {
+          "level_m": 2.93,
+          "time_utc": "2025-03-14 11:45",
+          "truncated": false
+        },
+        "Mordano": {
+          "level_m": 11.03,
+          "time_utc": "2025-03-14 13:30",
+          "truncated": false
+        },
+        "S.Agata": {
+          "level_m": 13.2,
+          "time_utc": "2025-03-14 14:00",
+          "truncated": false
+        },
+        "S.Bernardino": {
+          "level_m": 12.41,
+          "time_utc": "2025-03-14 15:00",
+          "truncated": false
+        }
+      }
+    },
+    {
+      "evento": "Marzo 2025",
+      "onda": "Marzo 2025 (Onda 2)",
+      "principale": true,
+      "peaks": {
+        "Firenzuola Idro": {
+          "level_m": 2.83,
+          "time_utc": "2025-03-14 18:00",
+          "truncated": false
+        },
+        "Borgo Tossignano": {
+          "level_m": 1.88,
+          "time_utc": "2025-03-14 19:30",
+          "truncated": false
+        },
+        "Codrignano": {
+          "level_m": 1.15,
+          "time_utc": "2025-03-14 19:45",
+          "truncated": false
+        },
+        "Imola": {
+          "level_m": 2.74,
+          "time_utc": "2025-03-14 20:30",
+          "truncated": false
+        },
+        "Mordano": {
+          "level_m": 11.04,
+          "time_utc": "2025-03-14 22:45",
+          "truncated": false
+        },
+        "S.Agata": {
+          "level_m": 13.23,
+          "time_utc": "2025-03-15 00:00",
+          "truncated": false
+        },
+        "S.Bernardino": {
+          "level_m": 12.43,
+          "time_utc": "2025-03-15 00:30",
+          "truncated": false
+        }
+      }
+    },
+    {
+      "evento": "Dicembre 2025",
+      "onda": "Dicembre 2025 (Onda 1)",
+      "principale": false,
+      "peaks": {
+        "Firenzuola Idro": {
+          "level_m": 2.08,
+          "time_utc": "2025-12-24 17:00",
+          "truncated": false
+        },
+        "Borgo Tossignano": {
+          "level_m": 1.07,
+          "time_utc": "2025-12-24 18:00",
+          "truncated": false
+        },
+        "Codrignano": {
+          "level_m": 0.59,
+          "time_utc": "2025-12-24 18:15",
+          "truncated": false
+        },
+        "Imola": {
+          "level_m": 2.22,
+          "time_utc": "2025-12-24 19:00",
+          "truncated": false
+        },
+        "Mordano": {
+          "level_m": 10.51,
+          "time_utc": "2025-12-24 21:30",
+          "truncated": false
+        },
+        "S.Agata": {
+          "level_m": 12.22,
+          "time_utc": "2025-12-24 23:15",
+          "truncated": false
+        },
+        "S.Bernardino": {
+          "level_m": 11.78,
+          "time_utc": "2025-12-25 00:30",
+          "truncated": false
+        }
+      }
+    },
+    {
+      "evento": "Dicembre 2025",
+      "onda": "Dicembre 2025 (Onda 2)",
+      "principale": true,
+      "peaks": {
+        "Firenzuola Idro": {
+          "level_m": 1.57,
+          "time_utc": "2025-12-25 11:15",
+          "truncated": false
+        },
+        "Borgo Tossignano": {
+          "level_m": 1.11,
+          "time_utc": "2025-12-25 15:45",
+          "truncated": false
+        },
+        "Codrignano": {
+          "level_m": 0.63,
+          "time_utc": "2025-12-25 13:15",
+          "truncated": false
+        },
+        "Imola": {
+          "level_m": 2.26,
+          "time_utc": "2025-12-25 14:30",
+          "truncated": false
+        },
+        "Mordano": {
+          "level_m": 10.98,
+          "time_utc": "2025-12-25 17:30",
+          "truncated": false
+        },
+        "S.Agata": {
+          "level_m": 12.87,
+          "time_utc": "2025-12-25 19:00",
+          "truncated": false
+        },
+        "S.Bernardino": {
+          "level_m": 12.27,
+          "time_utc": "2025-12-25 20:15",
+          "truncated": false
+        }
+      }
+    },
+    {
+      "evento": "Novembre 2026",
+      "onda": "Novembre 2026 (Onda 1)",
+      "principale": false,
+      "peaks": {
+        "Imola": {
+          "level_m": 0.7,
+          "time_utc": "2026-11-11 23:00",
+          "truncated": false
+        },
+        "Mordano": {
+          "level_m": 4.85,
+          "time_utc": "2026-11-12 01:00",
+          "truncated": false
+        },
+        "S.Agata": {
+          "level_m": 5.68,
+          "time_utc": "2026-11-12 03:30",
+          "truncated": false
+        },
+        "S.Bernardino": {
+          "level_m": 5.53,
+          "time_utc": "2026-11-12 08:00",
+          "truncated": false
+        }
+      }
+    },
+    {
+      "evento": "Novembre 2026",
+      "onda": "Novembre 2026 (Onda 2)",
+      "principale": false,
+      "peaks": {
+        "Firenzuola Idro": {
+          "level_m": 1.11,
+          "time_utc": "2026-11-12 00:15",
+          "truncated": false
+        },
+        "Borgo Tossignano": {
+          "level_m": 0.42,
+          "time_utc": "2026-11-12 02:45",
+          "truncated": false
+        },
+        "Codrignano": {
+          "level_m": 0.34,
+          "time_utc": "2026-11-12 02:45",
+          "truncated": false
+        },
+        "Imola": {
+          "level_m": 1.08,
+          "time_utc": "2026-11-12 04:15",
+          "truncated": false
+        },
+        "Mordano": {
+          "level_m": 5.88,
+          "time_utc": "2026-11-12 09:15",
+          "truncated": false
+        },
+        "S.Agata": {
+          "level_m": 6.58,
+          "time_utc": "2026-11-12 12:15",
+          "truncated": false
+        },
+        "S.Bernardino": {
+          "level_m": 6.66,
+          "time_utc": "2026-11-12 16:15",
+          "truncated": false
+        }
+      }
+    },
+    {
+      "evento": "Novembre 2026",
+      "onda": "Novembre 2026 (Onda 3)",
+      "principale": true,
+      "peaks": {
+        "Firenzuola Idro": {
+          "level_m": 3.3,
+          "time_utc": "2026-11-12 18:30",
+          "truncated": false
+        },
+        "Borgo Tossignano": {
+          "level_m": 2.08,
+          "time_utc": "2026-11-12 20:15",
+          "truncated": false
+        },
+        "Codrignano": {
+          "level_m": 1.04,
+          "time_utc": "2026-11-12 20:30",
+          "truncated": false
+        },
+        "Imola": {
+          "level_m": 2.66,
+          "time_utc": "2026-11-12 22:00",
+          "truncated": false
+        },
+        "Mordano": {
+          "level_m": 11.11,
+          "time_utc": "2026-11-13 00:30",
+          "truncated": false
+        },
+        "S.Agata": {
+          "level_m": 11.98,
+          "time_utc": "2026-11-13 02:45",
+          "truncated": false
+        },
+        "S.Bernardino": {
+          "level_m": 11.43,
+          "time_utc": "2026-11-13 05:45",
+          "truncated": false
+        }
+      }
+    },
+    {
+      "evento": "Novembre 2026",
+      "onda": "Novembre 2026 (Onda 4)",
+      "principale": false,
+      "peaks": {
+        "Firenzuola Idro": {
+          "level_m": 1.97,
+          "time_utc": "2026-11-13 15:00",
+          "truncated": false
+        },
+        "Borgo Tossignano": {
+          "level_m": 1.09,
+          "time_utc": "2026-11-13 14:15",
+          "truncated": false
+        },
+        "Codrignano": {
+          "level_m": 0.76,
+          "time_utc": "2026-11-13 14:30",
+          "truncated": false
+        },
+        "Imola": {
+          "level_m": 2.07,
+          "time_utc": "2026-11-13 15:30",
+          "truncated": false
+        },
+        "Mordano": {
+          "level_m": 10.03,
+          "time_utc": "2026-11-13 19:45",
+          "truncated": false
+        },
+        "S.Agata": {
+          "level_m": 11.21,
+          "time_utc": "2026-11-13 22:15",
+          "truncated": false
+        },
+        "S.Bernardino": {
+          "level_m": 10.96,
+          "time_utc": "2026-11-14 00:45",
+          "truncated": false
+        }
+      }
+    }
+  ],
+  "main_peaks_by_event": {
+    "Settembre 2024": {
+      "Firenzuola Idro": {
+        "level_m": 2.12,
+        "time_utc": "2024-09-18 16:45",
+        "truncated": false
+      },
+      "Borgo Tossignano": {
+        "level_m": 2.21,
+        "time_utc": "2024-09-18 18:30",
+        "truncated": false
+      },
+      "Codrignano": {
+        "level_m": 1.36,
+        "time_utc": "2024-09-18 18:15",
+        "truncated": false
+      },
+      "Imola": {
+        "level_m": 3.19,
+        "time_utc": "2024-09-18 20:15",
+        "truncated": false
+      },
+      "Mordano": {
+        "level_m": 11.89,
+        "time_utc": "2024-09-18 23:45",
+        "truncated": false
+      },
+      "S.Agata": {
+        "level_m": 13.51,
+        "time_utc": "2024-09-19 02:00",
+        "truncated": false
+      },
+      "S.Bernardino": {
+        "level_m": 12.6,
+        "time_utc": "2024-09-19 04:00",
+        "truncated": false
+      }
+    },
+    "Marzo 2025": {
+      "Firenzuola Idro": {
+        "level_m": 2.83,
+        "time_utc": "2025-03-14 18:00",
+        "truncated": false
+      },
+      "Borgo Tossignano": {
+        "level_m": 1.88,
+        "time_utc": "2025-03-14 19:30",
+        "truncated": false
+      },
+      "Codrignano": {
+        "level_m": 1.15,
+        "time_utc": "2025-03-14 19:45",
+        "truncated": false
+      },
+      "Imola": {
+        "level_m": 2.74,
+        "time_utc": "2025-03-14 20:30",
+        "truncated": false
+      },
+      "Mordano": {
+        "level_m": 11.04,
+        "time_utc": "2025-03-14 22:45",
+        "truncated": false
+      },
+      "S.Agata": {
+        "level_m": 13.23,
+        "time_utc": "2025-03-15 00:00",
+        "truncated": false
+      },
+      "S.Bernardino": {
+        "level_m": 12.43,
+        "time_utc": "2025-03-15 00:30",
+        "truncated": false
+      }
+    },
+    "Dicembre 2025": {
+      "Firenzuola Idro": {
+        "level_m": 1.57,
+        "time_utc": "2025-12-25 11:15",
+        "truncated": false
+      },
+      "Borgo Tossignano": {
+        "level_m": 1.11,
+        "time_utc": "2025-12-25 15:45",
+        "truncated": false
+      },
+      "Codrignano": {
+        "level_m": 0.63,
+        "time_utc": "2025-12-25 13:15",
+        "truncated": false
+      },
+      "Imola": {
+        "level_m": 2.26,
+        "time_utc": "2025-12-25 14:30",
+        "truncated": false
+      },
+      "Mordano": {
+        "level_m": 10.98,
+        "time_utc": "2025-12-25 17:30",
+        "truncated": false
+      },
+      "S.Agata": {
+        "level_m": 12.87,
+        "time_utc": "2025-12-25 19:00",
+        "truncated": false
+      },
+      "S.Bernardino": {
+        "level_m": 12.27,
+        "time_utc": "2025-12-25 20:15",
+        "truncated": false
+      }
+    },
+    "Novembre 2026": {
+      "Firenzuola Idro": {
+        "level_m": 3.3,
+        "time_utc": "2026-11-12 18:30",
+        "truncated": false
+      },
+      "Borgo Tossignano": {
+        "level_m": 2.08,
+        "time_utc": "2026-11-12 20:15",
+        "truncated": false
+      },
+      "Codrignano": {
+        "level_m": 1.04,
+        "time_utc": "2026-11-12 20:30",
+        "truncated": false
+      },
+      "Imola": {
+        "level_m": 2.66,
+        "time_utc": "2026-11-12 22:00",
+        "truncated": false
+      },
+      "Mordano": {
+        "level_m": 11.11,
+        "time_utc": "2026-11-13 00:30",
+        "truncated": false
+      },
+      "S.Agata": {
+        "level_m": 11.98,
+        "time_utc": "2026-11-13 02:45",
+        "truncated": false
+      },
+      "S.Bernardino": {
+        "level_m": 11.43,
+        "time_utc": "2026-11-13 05:45",
+        "truncated": false
+      }
+    }
+  },
+  "relations": {
+    "Firenzuola Idro": {
+      "Borgo Tossignano": {
+        "n_waves": 7,
+        "lag_hours": 1.67,
+        "lag_minutes": 100,
+        "lag_std_hours": 1.07,
+        "slope": 0.5876,
+        "intercept": 0.1587,
+        "ratio_median": 0.6303,
+        "x_offset": 0.0,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.8,
+          0.91,
+          1.089,
+          1.24,
+          1.35,
+          1.534,
+          1.73,
+          2.078,
+          2.21,
+          2.83,
+          3.3,
+          3.99
+        ],
+        "curve_y": [
+          0.179,
+          0.3,
+          0.413,
+          0.56,
+          0.69,
+          0.949,
+          1.077,
+          1.525,
+          1.972,
+          1.972,
+          2.08,
+          2.33
+        ],
+        "slope_lo": 0.9295,
+        "slope_hi": 0.4211,
+        "corr": 0.875,
+        "mae_m": 0.18
+      },
+      "Codrignano": {
+        "n_waves": 7,
+        "lag_hours": 1.92,
+        "lag_minutes": 115,
+        "lag_std_hours": 0.4,
+        "slope": 0.3203,
+        "intercept": 0.1564,
+        "ratio_median": 0.3584,
+        "x_offset": 0.0,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.8,
+          0.92,
+          1.094,
+          1.25,
+          1.35,
+          1.534,
+          1.73,
+          2.08,
+          2.21,
+          2.83,
+          3.3,
+          3.99
+        ],
+        "curve_y": [
+          0.266,
+          0.3,
+          0.363,
+          0.395,
+          0.4,
+          0.556,
+          0.608,
+          0.884,
+          1.161,
+          1.161,
+          1.161,
+          1.43
+        ],
+        "slope_lo": 0.2433,
+        "slope_hi": 0.2857,
+        "corr": 0.783,
+        "mae_m": 0.13
+      },
+      "Imola": {
+        "n_waves": 8,
+        "lag_hours": 3.08,
+        "lag_minutes": 185,
+        "lag_std_hours": 1.05,
+        "slope": 0.4728,
+        "intercept": 1.2727,
+        "ratio_median": 1.0119,
+        "x_offset": 0.0,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.81,
+          0.92,
+          1.103,
+          1.25,
+          1.36,
+          1.534,
+          1.74,
+          2.076,
+          2.24,
+          2.83,
+          3.3,
+          3.99
+        ],
+        "curve_y": [
+          0.789,
+          0.987,
+          1.184,
+          1.408,
+          1.59,
+          1.973,
+          2.132,
+          2.498,
+          2.82,
+          2.82,
+          2.82,
+          2.93
+        ],
+        "slope_lo": 1.4567,
+        "slope_hi": 0.2258,
+        "corr": 0.768,
+        "mae_m": 0.23
+      },
+      "Mordano": {
+        "n_waves": 8,
+        "lag_hours": 5.67,
+        "lag_minutes": 340,
+        "lag_std_hours": 1.43,
+        "slope": 1.0886,
+        "intercept": 7.7273,
+        "ratio_median": 5.0721,
+        "x_offset": 0.0,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.83,
+          0.945,
+          1.12,
+          1.265,
+          1.538,
+          1.84,
+          2.078,
+          2.25,
+          2.83,
+          3.3,
+          3.99
+        ],
+        "curve_y": [
+          5.419,
+          6.106,
+          6.833,
+          8.895,
+          10.145,
+          10.468,
+          10.865,
+          11.241,
+          11.241,
+          11.241,
+          11.241
+        ],
+        "slope_lo": 3.0,
+        "slope_hi": 0.1,
+        "corr": 0.653,
+        "mae_m": 0.53
+      },
+      "S.Agata": {
+        "n_waves": 8,
+        "lag_hours": 7.83,
+        "lag_minutes": 470,
+        "lag_std_hours": 1.97,
+        "slope": 1.3313,
+        "intercept": 8.6931,
+        "ratio_median": 5.7827,
+        "x_offset": 0.0,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.85,
+          0.97,
+          1.133,
+          1.28,
+          1.539,
+          1.86,
+          2.079,
+          2.26,
+          2.83,
+          3.3,
+          3.99
+        ],
+        "curve_y": [
+          6.53,
+          7.15,
+          8.319,
+          10.803,
+          11.777,
+          12.019,
+          12.534,
+          12.912,
+          12.912,
+          12.912,
+          13.2
+        ],
+        "slope_lo": 3.0,
+        "slope_hi": 0.1664,
+        "corr": 0.657,
+        "mae_m": 0.77
+      },
+      "S.Bernardino": {
+        "n_waves": 7,
+        "lag_hours": 9.92,
+        "lag_minutes": 595,
+        "lag_std_hours": 1.9,
+        "slope": 0.15,
+        "intercept": 11.6001,
+        "ratio_median": 5.5635,
+        "x_offset": 0.0,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.86,
+          0.99,
+          1.147,
+          1.29,
+          1.545,
+          1.935,
+          2.089,
+          2.325,
+          2.83,
+          3.3,
+          3.99
+        ],
+        "curve_y": [
+          6.898,
+          8.212,
+          9.634,
+          10.747,
+          11.483,
+          11.604,
+          11.972,
+          12.164,
+          12.164,
+          12.164,
+          12.41
+        ],
+        "slope_lo": 3.0,
+        "slope_hi": 0.1476,
+        "corr": 0.464,
+        "mae_m": 0.47
+      }
+    },
+    "Borgo Tossignano": {
+      "Codrignano": {
+        "n_waves": 5,
+        "lag_hours": 0.25,
+        "lag_minutes": 15,
+        "lag_std_hours": 0.2,
+        "slope": 0.4808,
+        "intercept": 0.1814,
+        "ratio_median": 0.478,
+        "x_offset": 0.5,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.15,
+          0.27,
+          0.345,
+          0.42,
+          0.53,
+          0.63,
+          0.74,
+          0.86,
+          0.99,
+          1.09,
+          1.4,
+          1.88,
+          2.08,
+          2.33
+        ],
+        "curve_y": [
+          0.25,
+          0.28,
+          0.3,
+          0.399,
+          0.42,
+          0.42,
+          0.42,
+          0.434,
+          0.592,
+          0.705,
+          0.96,
+          1.095,
+          1.095,
+          1.43
+        ],
+        "slope_lo": 0.4474,
+        "slope_hi": 0.5851,
+        "corr": 0.903,
+        "mae_m": 0.05
+      },
+      "Imola": {
+        "n_waves": 7,
+        "lag_hours": 1.42,
+        "lag_minutes": 85,
+        "lag_std_hours": 0.32,
+        "slope": 0.8836,
+        "intercept": 1.0142,
+        "ratio_median": 1.1739,
+        "x_offset": 0.5,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.17,
+          0.28,
+          0.405,
+          0.54,
+          0.65,
+          0.75,
+          0.87,
+          1.0,
+          1.095,
+          1.42,
+          1.88,
+          2.08,
+          2.21,
+          2.33
+        ],
+        "curve_y": [
+          0.76,
+          0.965,
+          1.108,
+          1.36,
+          1.53,
+          1.7,
+          1.855,
+          1.99,
+          2.152,
+          2.47,
+          2.7,
+          2.7,
+          3.06,
+          3.06
+        ],
+        "slope_lo": 1.6042,
+        "slope_hi": 0.6484,
+        "corr": 0.954,
+        "mae_m": 0.08
+      },
+      "Mordano": {
+        "n_waves": 8,
+        "lag_hours": 4.0,
+        "lag_minutes": 240,
+        "lag_std_hours": 1.41,
+        "slope": 2.009,
+        "intercept": 7.2476,
+        "ratio_median": 5.4734,
+        "x_offset": 0.5,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.165,
+          0.29,
+          0.417,
+          0.57,
+          0.68,
+          0.78,
+          0.9,
+          1.101,
+          1.445,
+          1.88,
+          2.08,
+          2.21,
+          2.33
+        ],
+        "curve_y": [
+          5.13,
+          5.851,
+          6.745,
+          8.061,
+          8.761,
+          9.511,
+          10.015,
+          10.762,
+          10.925,
+          11.04,
+          11.11,
+          11.46,
+          11.46
+        ],
+        "slope_lo": 3.0,
+        "slope_hi": 0.6049,
+        "corr": 0.821,
+        "mae_m": 0.35
+      },
+      "S.Agata": {
+        "n_waves": 8,
+        "lag_hours": 6.17,
+        "lag_minutes": 370,
+        "lag_std_hours": 2.03,
+        "slope": 2.3765,
+        "intercept": 8.2287,
+        "ratio_median": 6.3046,
+        "x_offset": 0.5,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.17,
+          0.31,
+          0.432,
+          0.59,
+          0.69,
+          0.8,
+          0.92,
+          1.12,
+          1.445,
+          1.88,
+          2.08,
+          2.21,
+          2.33
+        ],
+        "curve_y": [
+          6.256,
+          7.059,
+          8.139,
+          9.97,
+          10.656,
+          11.376,
+          11.756,
+          12.48,
+          12.722,
+          12.722,
+          12.722,
+          13.355,
+          13.355
+        ],
+        "slope_lo": 3.0,
+        "slope_hi": 0.7157,
+        "corr": 0.808,
+        "mae_m": 0.58
+      },
+      "S.Bernardino": {
+        "n_waves": 8,
+        "lag_hours": 8.25,
+        "lag_minutes": 495,
+        "lag_std_hours": 3.03,
+        "slope": 1.98,
+        "intercept": 8.3005,
+        "ratio_median": 6.0579,
+        "x_offset": 0.5,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.18,
+          0.31,
+          0.41,
+          0.48,
+          0.61,
+          0.71,
+          0.81,
+          0.94,
+          1.091,
+          1.17,
+          1.47,
+          1.88,
+          2.08,
+          2.21,
+          2.33
+        ],
+        "curve_y": [
+          6.54,
+          7.302,
+          7.302,
+          9.693,
+          10.234,
+          10.8,
+          11.288,
+          11.426,
+          11.748,
+          12.07,
+          12.07,
+          12.07,
+          12.07,
+          12.505,
+          12.505
+        ],
+        "slope_lo": 3.0,
+        "slope_hi": 0.3754,
+        "corr": 0.77,
+        "mae_m": 0.44
+      }
+    },
+    "Codrignano": {
+      "Imola": {
+        "n_waves": 8,
+        "lag_hours": 1.17,
+        "lag_minutes": 70,
+        "lag_std_hours": 0.4,
+        "slope": 1.3425,
+        "intercept": 1.1687,
+        "ratio_median": 1.9373,
+        "x_offset": 0.3,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.14,
+          0.245,
+          0.3,
+          0.345,
+          0.39,
+          0.45,
+          0.51,
+          0.587,
+          0.63,
+          0.67,
+          0.76,
+          0.935,
+          1.04,
+          1.15,
+          1.36,
+          1.43
+        ],
+        "curve_y": [
+          1.125,
+          1.125,
+          1.125,
+          1.226,
+          1.326,
+          1.473,
+          1.61,
+          2.167,
+          2.173,
+          2.173,
+          2.173,
+          2.428,
+          2.66,
+          2.74,
+          3.06,
+          3.06
+        ],
+        "slope_lo": 1.1223,
+        "slope_hi": 1.3234,
+        "corr": 0.874,
+        "mae_m": 0.08
+      },
+      "Mordano": {
+        "n_waves": 8,
+        "lag_hours": 3.75,
+        "lag_minutes": 225,
+        "lag_std_hours": 1.25,
+        "slope": 3.0028,
+        "intercept": 7.5687,
+        "ratio_median": 8.7393,
+        "x_offset": 0.3,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.13,
+          0.255,
+          0.338,
+          0.39,
+          0.45,
+          0.52,
+          0.59,
+          0.63,
+          0.69,
+          0.76,
+          0.95,
+          1.04,
+          1.15,
+          1.36,
+          1.43
+        ],
+        "curve_y": [
+          6.172,
+          6.462,
+          7.205,
+          7.948,
+          8.354,
+          9.736,
+          10.506,
+          10.506,
+          10.506,
+          10.506,
+          10.758,
+          11.075,
+          11.075,
+          11.46,
+          11.46
+        ],
+        "slope_lo": 3.0,
+        "slope_hi": 1.4236,
+        "corr": 0.711,
+        "mae_m": 0.4
+      },
+      "S.Agata": {
+        "n_waves": 8,
+        "lag_hours": 5.92,
+        "lag_minutes": 355,
+        "lag_std_hours": 1.93,
+        "slope": 3.6661,
+        "intercept": 8.5047,
+        "ratio_median": 9.7027,
+        "x_offset": 0.3,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.13,
+          0.22,
+          0.27,
+          0.345,
+          0.41,
+          0.46,
+          0.53,
+          0.613,
+          0.72,
+          0.76,
+          0.96,
+          1.04,
+          1.15,
+          1.36,
+          1.43
+        ],
+        "curve_y": [
+          7.182,
+          7.618,
+          7.618,
+          8.669,
+          9.72,
+          10.436,
+          11.418,
+          12.119,
+          12.119,
+          12.119,
+          12.15,
+          12.15,
+          13.23,
+          13.355,
+          13.355
+        ],
+        "slope_lo": 3.0,
+        "slope_hi": 1.8448,
+        "corr": 0.71,
+        "mae_m": 0.56
+      },
+      "S.Bernardino": {
+        "n_waves": 8,
+        "lag_hours": 8.0,
+        "lag_minutes": 480,
+        "lag_std_hours": 2.93,
+        "slope": 3.0358,
+        "intercept": 8.5473,
+        "ratio_median": 9.456,
+        "x_offset": 0.3,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.13,
+          0.22,
+          0.27,
+          0.353,
+          0.41,
+          0.47,
+          0.54,
+          0.615,
+          0.745,
+          0.96,
+          1.04,
+          1.15,
+          1.36,
+          1.43
+        ],
+        "curve_y": [
+          7.186,
+          8.05,
+          8.05,
+          8.782,
+          9.844,
+          10.477,
+          11.652,
+          11.652,
+          11.652,
+          11.652,
+          11.652,
+          12.43,
+          12.505,
+          12.505
+        ],
+        "slope_lo": 3.0,
+        "slope_hi": 1.815,
+        "corr": 0.666,
+        "mae_m": 0.48
+      }
+    },
+    "Imola": {
+      "Mordano": {
+        "n_waves": 9,
+        "lag_hours": 2.58,
+        "lag_minutes": 155,
+        "lag_std_hours": 1.02,
+        "slope": 2.8315,
+        "intercept": 3.4572,
+        "ratio_median": 4.7342,
+        "x_offset": 0.0,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.705,
+          0.92,
+          1.105,
+          1.25,
+          1.375,
+          1.54,
+          1.7,
+          1.86,
+          1.99,
+          2.07,
+          2.23,
+          2.38,
+          2.66,
+          2.74,
+          2.93,
+          3.19
+        ],
+        "curve_y": [
+          4.906,
+          5.75,
+          6.479,
+          7.479,
+          8.129,
+          8.629,
+          9.48,
+          9.834,
+          10.058,
+          10.058,
+          10.775,
+          10.967,
+          11.06,
+          11.06,
+          11.06,
+          11.89
+        ],
+        "slope_lo": 3.0,
+        "slope_hi": 1.1614,
+        "corr": 0.955,
+        "mae_m": 0.12
+      },
+      "S.Agata": {
+        "n_waves": 9,
+        "lag_hours": 4.75,
+        "lag_minutes": 285,
+        "lag_std_hours": 1.62,
+        "slope": 3.2994,
+        "intercept": 3.8875,
+        "ratio_median": 5.4155,
+        "x_offset": 0.0,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.71,
+          0.925,
+          1.08,
+          1.16,
+          1.27,
+          1.4,
+          1.57,
+          1.74,
+          1.86,
+          2.045,
+          2.232,
+          2.39,
+          2.66,
+          2.74,
+          2.93,
+          3.19
+        ],
+        "curve_y": [
+          5.839,
+          6.608,
+          6.608,
+          8.82,
+          9.35,
+          10.062,
+          10.609,
+          11.284,
+          11.399,
+          11.399,
+          12.41,
+          12.489,
+          12.489,
+          13.215,
+          13.215,
+          13.51
+        ],
+        "slope_lo": 3.0,
+        "slope_hi": 1.1484,
+        "corr": 0.951,
+        "mae_m": 0.18
+      },
+      "S.Bernardino": {
+        "n_waves": 9,
+        "lag_hours": 6.83,
+        "lag_minutes": 410,
+        "lag_std_hours": 2.62,
+        "slope": 2.9453,
+        "intercept": 4.1784,
+        "ratio_median": 5.2947,
+        "x_offset": 0.0,
+        "w_ols": 1.0,
+        "curve_x": [
+          0.708,
+          0.95,
+          1.08,
+          1.17,
+          1.29,
+          1.43,
+          1.61,
+          1.78,
+          1.875,
+          2.06,
+          2.235,
+          2.47,
+          2.66,
+          2.74,
+          2.93,
+          3.19
+        ],
+        "curve_y": [
+          5.643,
+          6.684,
+          6.684,
+          9.484,
+          9.49,
+          10.327,
+          10.854,
+          11.169,
+          11.169,
+          11.169,
+          11.882,
+          11.901,
+          11.901,
+          12.42,
+          12.42,
+          12.6
+        ],
+        "slope_lo": 3.0,
+        "slope_hi": 0.7515,
+        "corr": 0.923,
+        "mae_m": 0.14
+      }
+    },
+    "Mordano": {
+      "S.Agata": {
+        "n_waves": 9,
+        "lag_hours": 2.17,
+        "lag_minutes": 130,
+        "lag_std_hours": 0.72,
+        "slope": 1.155,
+        "intercept": -0.0421,
+        "ratio_median": 1.1627,
+        "x_offset": 0.0,
+        "w_ols": 1.0,
+        "curve_x": [
+          4.793,
+          5.35,
+          5.88,
+          6.31,
+          7.315,
+          7.99,
+          8.62,
+          9.31,
+          9.77,
+          10.085,
+          10.57,
+          11.066,
+          11.89
+        ],
+        "curve_y": [
+          5.675,
+          6.5,
+          6.58,
+          7.874,
+          8.95,
+          9.681,
+          10.37,
+          11.197,
+          11.27,
+          11.622,
+          12.475,
+          12.827,
+          13.51
+        ],
+        "slope_lo": 1.2982,
+        "slope_hi": 1.0566,
+        "corr": 0.99,
+        "mae_m": 0.27
+      },
+      "S.Bernardino": {
+        "n_waves": 9,
+        "lag_hours": 4.25,
+        "lag_minutes": 255,
+        "lag_std_hours": 1.95,
+        "slope": 1.044,
+        "intercept": 0.5455,
+        "ratio_median": 1.1208,
+        "x_offset": 0.0,
+        "w_ols": 1.0,
+        "curve_x": [
+          4.77,
+          5.42,
+          5.88,
+          6.31,
+          7.36,
+          8.15,
+          8.78,
+          9.35,
+          9.81,
+          10.115,
+          10.575,
+          11.066,
+          11.89
+        ],
+        "curve_y": [
+          5.462,
+          6.66,
+          6.66,
+          8.337,
+          9.478,
+          10.07,
+          10.61,
+          11.061,
+          11.061,
+          11.357,
+          11.961,
+          12.142,
+          12.6
+        ],
+        "slope_lo": 1.5508,
+        "slope_hi": 0.7399,
+        "corr": 0.981,
+        "mae_m": 0.22
+      }
+    },
+    "S.Agata": {
+      "S.Bernardino": {
+        "n_waves": 9,
+        "lag_hours": 2.08,
+        "lag_minutes": 125,
+        "lag_std_hours": 1.31,
+        "slope": 0.8993,
+        "intercept": 0.6348,
+        "ratio_median": 0.9541,
+        "x_offset": 0.0,
+        "w_ols": 1.0,
+        "curve_x": [
+          5.33,
+          5.68,
+          6.32,
+          6.58,
+          7.39,
+          8.63,
+          9.6,
+          10.31,
+          11.1,
+          11.36,
+          11.9,
+          12.33,
+          12.925,
+          13.215,
+          13.51
+        ],
+        "curve_y": [
+          4.89,
+          5.53,
+          6.631,
+          6.66,
+          7.71,
+          9.05,
+          9.954,
+          10.46,
+          10.935,
+          11.231,
+          11.446,
+          11.871,
+          12.271,
+          12.42,
+          12.6
+        ],
+        "slope_lo": 1.2607,
+        "slope_hi": 0.6366,
+        "corr": 0.993,
+        "mae_m": 0.03
+      }
+    },
+    "S.Bernardino": {}
+  }
+}
